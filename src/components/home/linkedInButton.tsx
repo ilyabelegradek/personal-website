@@ -1,10 +1,15 @@
 import IconButton from "@mui/material/IconButton";
 import SvgIconLocal from "../resume/svgIconLocal";
 import { ICONS } from "@/src/types/types";
+import { ENV } from "@/src/constants/environmentConstants";
 
 export default function LinkedInButton() {
+  const linkedInUrl = ENV.LINKEDIN.startsWith("http")
+    ? ENV.LINKEDIN
+    : `https://${ENV.LINKEDIN}`;
+
   return (
-    <a href="https://www.linkedin.com/in/ilya-belegradek/" target="_blank">
+    <a href={linkedInUrl} target="_blank">
       <IconButton
         size="large"
         edge="start"

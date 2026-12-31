@@ -14,6 +14,7 @@ import {
   reactWork,
 } from "@/src/constants/resumeConstants";
 import { SvgIconPDF } from "./svgIconPDF";
+import { ENV } from "@/src/constants/environmentConstants";
 
 export default function ResumePDF(props: {
   t: ReturnType<typeof useTranslations>;
@@ -39,23 +40,23 @@ export default function ResumePDF(props: {
           <View style={resumeStyles.infoColumn}>
             <View style={resumeStyles.iconRow}>
               <Text style={resumeStyles.infoItem}>
-                {process.env.NEXT_PUBLIC_EMAIL}
+                {ENV.EMAIL}
               </Text>
               <SvgIconPDF id={ICONS.EMAIL} />
             </View>
             <View style={resumeStyles.iconRow}>
               <Text style={resumeStyles.infoItem}>
-                {process.env.NEXT_PUBLIC_PHONE}
+                {ENV.PHONE}
               </Text>
               <SvgIconPDF id={ICONS.PHONE} />
             </View>
             <View style={resumeStyles.iconRowCentered}>
               <View style={resumeStyles.infoColumn}>
                 <Text style={resumeStyles.infoItem}>
-                  {process.env.NEXT_PUBLIC_WEBSITE}
+                  {ENV.WEBSITE}
                 </Text>
                 <Text style={resumeStyles.infoItem}>
-                  {process.env.NEXT_PUBLIC_LINKEDIN_SHORT}
+                  {ENV.LINKEDIN_SHORT}
                 </Text>
               </View>
               <SvgIconPDF id={ICONS.WEB} />

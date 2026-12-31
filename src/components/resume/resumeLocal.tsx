@@ -13,6 +13,7 @@ import {
   reactWork,
 } from "@/src/constants/resumeConstants";
 import SvgIconLocal from "./svgIconLocal";
+import { ENV } from "@/src/constants/environmentConstants";
 
 export default function ResumeLocal() {
   const t = useTranslations("Resume");
@@ -50,23 +51,23 @@ export default function ResumeLocal() {
         >
           <div className="flex flex-row gap-1">
             <Typography variant="titleFont">
-              {process.env.NEXT_PUBLIC_EMAIL}
+              {ENV.EMAIL}
             </Typography>
             <SvgIconLocal id={ICONS.EMAIL} />
           </div>
           <div className="flex flex-row gap-1">
             <Typography variant="titleFont">
-              {process.env.NEXT_PUBLIC_PHONE}
+              {ENV.PHONE}
             </Typography>
             <SvgIconLocal id={ICONS.PHONE} />
           </div>
           <div className="flex flex-row gap-1 items-center">
             <div className="flex flex-col items-end">
               <Typography variant="titleFont">
-                {process.env.NEXT_PUBLIC_WEBSITE}
+                {ENV.WEBSITE}
               </Typography>
               <Typography variant="titleFont">
-                {process.env.NEXT_PUBLIC_LINKEDIN_SHORT}
+                {ENV.LINKEDIN_SHORT}
               </Typography>
             </div>
             <SvgIconLocal id={ICONS.WEB} />

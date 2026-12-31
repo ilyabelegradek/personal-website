@@ -1,8 +1,9 @@
 import { ResumeBulletedList } from "@/src/types/types";
+import { ENV } from "./environmentConstants";
 
 export const infoAddress = [
-  process.env.NEXT_PUBLIC_STREET,
-  process.env.NEXT_PUBLIC_CITY,
+  ENV.STREET,
+  ENV.CITY,
 ];
 
 export const androidWork: ResumeBulletedList = {

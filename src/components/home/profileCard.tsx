@@ -7,6 +7,7 @@ import LinkedInButton from "./linkedInButton";
 import GithubButton from "./githubButton";
 import ResumeWrapper from "../resume/resumeWrapper";
 import { getTranslations } from "next-intl/server";
+import { ENV } from "@/src/constants/environmentConstants";
 
 export default async function ProfileCard() {
   const t = await getTranslations("Global");
@@ -28,10 +29,10 @@ export default async function ProfileCard() {
           {t("name")}
         </Typography>
         <Typography className="flex" variant="titleFont">
-          {process.env.NEXT_PUBLIC_EMAIL}
+          {ENV.EMAIL}
         </Typography>
         <Typography className="flex" variant="titleFont">
-          {process.env.NEXT_PUBLIC_PHONE}
+          {ENV.PHONE}
         </Typography>
       </CardContent>
       <CardActions className="border">
